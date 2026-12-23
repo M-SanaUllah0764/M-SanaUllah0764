@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 246" width="1000" height="246">
+  <rect width="1000" height="246" rx="22" fill="#10100f"/>
+  <g fill="none" stroke="#ff633e" transform="translate(857 124) rotate(-30)">
+    <ellipse rx="98" ry="62"/><ellipse rx="108" ry="68"/><ellipse rx="118" ry="74"/><ellipse rx="128" ry="80"/><ellipse rx="138" ry="86"/><ellipse rx="148" ry="92"/><ellipse rx="158" ry="98"/><ellipse rx="168" ry="104"/><ellipse rx="178" ry="110"/>
+  </g>
+  <clipPath id="mark"><rect width="1000" height="246" rx="22"/></clipPath>
+  <g clip-path="url(#mark)" fill="#ff633e">
+    <path transform="translate(48 35) scale(1.3)" d="M0 27 10 3h7L7 27zm10 0L20 3h7L17 27zm10 0L30 3h6l-9 24z"/>
+    <path transform="translate(803 79) scale(3)" d="M0 27 10 3h7L7 27zm10 0L20 3h7L17 27zm10 0L30 3h6l-9 24z"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="114" y="64" fill="#ff8568" font-size="19" letter-spacing="3">LAHORE, PAKISTAN</text>
+    <text x="44" y="143" fill="#f6f4ed" font-size="57" font-weight="700" letter-spacing="-2">Muhammad SanaUllah<tspan fill="#ff633e">.</tspan></text>
+    <text x="48" y="199" fill="#d8d5cf" font-size="28">Full Stack Engineer &#183; Team Lead at 724.ONE</text>
+  </g>
+</svg>
